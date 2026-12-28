@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 239｜Misregistered Spot-Colour Poster: re-observes a photo as an experimental independent-magazine poster in risograph and screen-print language — the subject cropped, enlarged, partly hidden or reduced to its most memorable part, keeping a soft analogue photo feel under two to four spot colours from the photo, translucent overprints, visible halftone dots, slight misregistration, ink bleed and faint photocopy noise — in an asymmetric layout with large negative space on warm off-white uncoated paper, where a big, rounded grotesk headline grows almost to the scale of the image and overlaps it, against tiny supporting text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-239 or asks for risograph, halftone spot-colour or big-type editorial posters from a photo.",
-  "short_description": "专色错版海报：把照片做成网点、错版、大字当图形的专色孔版实验海报",
+  "short_description": "肥厚粗圆字·孔版套印·社团传单：把照片做成网点、错版、大字当图形的专色孔版实验海报",
   "zh-CN": {
-    "name": "专色错版海报",
+    "name": "肥厚粗圆字·孔版套印·社团传单",
+    "old_name": "专色错版海报",
+    "open": "肥厚的粗圆大字占去快半张纸，原图只留一截粗网点。底面换成糙纸，靠少量专色套印出来。",
+    "points": [
+      {
+        "title": "裁到只剩干活的手",
+        "text": "画图纸那张，角落印着「SAME HANDS」。下巴、大半上身和木桌都裁掉了。画面留着短袖、手臂、握笔的手、图纸和木尺。少了半个身子，倒像把镜头推到笔尖前。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "拿极小的字衬出大块头",
+        "text": "黑巴哥那张，比例一拉开，小狗也能显大。狗头和大字放得很大，左下角的字缩得极小。这么一对比，娇小的巴哥犬看着反倒大了一圈。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "把粗圆大字压在网点上，角落配极小的字。再限定少量专色，做出轻微错版叠印。换拍旧水壶也行，把壶嘴和热气裁成双色网点，顶上压大字就行。",
+    "trick_prompt": "暖白糙纸底，主体局部裁切放大为粗半调网点；少量专色轻微错版叠印，顶上压粗圆大字，角落配极小字。",
+    "when": "局部有看头的照片都能用：猫狗大头照、带泡咖啡、干活的手。",
     "tagline": "把照片做成一张专色孔版实验海报：大字当图形，网点、错版、暖白纸。",
     "look": "照片主体被重新观察一遍：可以裁切、放大、遮挡，或只留最有记忆点的局部，保留柔和的模拟影像感，再用 Risograph 和丝网的语言重新印一遍。看得见两到四种从照片提炼的专色、半透明叠印出的新中间色、明显的半调网点、轻微错版、墨迹渗边和细微的复印噪点。构图不对称，留白很大，所有元素围绕一个视觉中心。标题用宽厚圆润的 Grotesk 字体，可以大到接近图形，和图像互相遮挡、穿插，辅助小字则极小极轻。底是温暖的未涂布米白纸，带纸纤维和有意为之的小瑕疵。",
     "traits": [
