@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 239｜Misregistered Spot-Colour Poster: re-observes a photo as an experimental independent-magazine poster in risograph and screen-print language — the subject cropped, enlarged, partly hidden or reduced to its most memorable part, keeping a soft analogue photo feel under two to four spot colours from the photo, translucent overprints, visible halftone dots, slight misregistration, ink bleed and faint photocopy noise — in an asymmetric layout with large negative space on warm off-white uncoated paper, where a big, rounded grotesk headline grows almost to the scale of the image and overlaps it, against tiny supporting text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-239 or asks for risograph, halftone spot-colour or big-type editorial posters from a photo.",
+  "skill_description": "XXD Panel 239｜Heavy Rounded Type · Risograph Overprint · Club Flyer: re-observes a photo as an experimental independent-magazine poster in risograph and screen-print language — the subject cropped, enlarged, partly hidden or reduced to its most memorable part, keeping a soft analogue photo feel under two to four spot colours from the photo, translucent overprints, visible halftone dots, slight misregistration, ink bleed and faint photocopy noise — in an asymmetric layout with large negative space on warm off-white uncoated paper, where a big, rounded grotesk headline grows almost to the scale of the image and overlaps it, against tiny supporting text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-239 or asks for risograph, halftone spot-colour or big-type editorial posters from a photo. Formerly Misregistered Spot-Colour Poster.",
   "short_description": "肥厚粗圆字·孔版套印·社团传单：把照片做成网点、错版、大字当图形的专色孔版实验海报",
   "zh-CN": {
     "name": "肥厚粗圆字·孔版套印·社团传单",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Misregistered Spot-Colour Poster",
+    "name": "Heavy Rounded Type · Risograph Overprint · Club Flyer",
+    "old_name": "Misregistered Spot-Colour Poster",
+    "open": "Big, heavy rounded letters take up nearly half the page. The original photo is reduced to a cropped patch of coarse halftone. The background switches to rough paper, printed with a small set of spot colours.",
+    "points": [
+      {
+        "title": "Crop to the working hands",
+        "text": "The blueprint image has “SAME HANDS” printed in a corner. The chin, most of the upper body and the wooden table have been cropped away. What remains is a short sleeve, an arm, a hand holding a pen, the architectural drawing and a wooden ruler. With half the body gone, it feels as if the camera has moved right up to the pen tip.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Tiny type makes the big shapes bigger",
+        "text": "In the black pug image, stretching the contrast in scale makes even a small dog look big. The dog's head and the large type take up plenty of space, while the text in the lower left is minute. Against those huge shapes, the petite pug seems to grow a size.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Set big, rounded letters over the halftone and tuck very small type into a corner. Limit the palette to a few spot colours and give the overprint a slight misregistration. An old kettle works too: crop the spout and steam into two-colour halftone, then set big type across the top.",
+    "trick_prompt": "Warm off-white uncoated paper background, subject cropped in close and enlarged into coarse halftone dots; a few spot colours with slight misregistered overprint, big rounded type across the top, tiny type in a corner.",
+    "when": "Works with any photo that has an interesting detail: a close-up of a cat or dog, a foamy coffee, or hands at work.",
     "tagline": "Turns a photo into an experimental spot-colour print poster with big type, halftone and misregistration.",
     "look": "Your subject is looked at again: it may be cropped, enlarged, partly hidden or reduced to its most memorable part, keeping a soft analogue photo feel, then reprinted in risograph and screen-print language. You can see two to four spot colours drawn from the photo, new in-between colours where translucent inks overlap, visible halftone dots, slight misregistration, ink bleed and faint photocopy noise. The layout is asymmetric with plenty of empty space, and everything revolves around one visual centre. The headline is set in a broad, rounded grotesk and can grow almost to the size of the image, overlapping or tucking behind it, while supporting text stays tiny and light. The ground is warm off-white uncoated paper with fibres and small, deliberate imperfections.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "特色の版ずれポスター",
-    "tagline": "写真を、文字が図になる特色孔版の実験ポスターにします。網点、版ずれ、暖かな紙。",
+    "name": "太く丸い文字・リソグラフの重ね刷り・サークルのチラシ",
+    "old_name": "特色の版ずれポスター",
+    "open": "太く丸い大きな文字が、紙の半分近くを占めています。元の写真は粗い網点が一部残るだけで、背景をざらついた紙に替え、少ない特色の重ね刷りで仕上げています。",
+    "points": [
+      {
+        "title": "働く手だけを残すトリミング",
+        "text": "図面を描いている人の絵には、隅に「SAME HANDS」と印刷されています。あごと上半身の大半、木の机を画面から切り取り、半袖、腕、筆記具を握る手、図面、木の定規を残しています。上半身の大半が切り取られたぶん、ペン先の前までカメラを寄せたように見えます。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "極小の文字で大きさを引き立てる",
+        "text": "黒いパグの絵では、大きさの差をつけると小さな犬も大きく見えます。犬の頭と文字を大きく配置し、左下の文字は極小にしています。この対比で、小柄なパグがひと回り大きく見えます。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "太く丸い大きな文字を網点に重ね、隅に極小の文字を添えます。特色の数を少なく絞り、少し版ズレさせて重ね刷りします。古いケトルを撮った写真でも使えます。注ぎ口と湯気を切り取り、2色の網点にして、上に大きな文字を重ねればできます。",
+    "trick_prompt": "生成り色のざら紙の背景、主役の一部を切り取って拡大した粗いハーフトーン網点、少ない特色をわずかに版ズレさせて重ね刷り、上に重ねた太く丸い大きな文字、隅に極小の文字。",
+    "when": "一部に見どころがある写真なら使えます。猫や犬の顔のアップ、泡のあるコーヒー、作業する手などです。",
+    "tagline": "写真を、大きな文字を図形にした実験的なリソグラフポスターに仕上げます。網点と版ズレを重ね、生成り色の紙に刷ります。",
     "look": "主役をもう一度見直します。切ったり、拡大したり、隠したり、いちばん印象的な部分だけを残したりしてよく、柔らかなアナログ写真の感じを残したまま、リソグラフやシルクスクリーンの言葉で刷り直します。写真から取った特色二〜四色、半透明のインクが重なってできる新しい中間色、はっきりした網点、わずかな版ずれ、インクのにじみ、かすかなコピーのノイズが見えます。構図は非対称で余白が大きく、すべてが一つの視覚の中心をめぐります。見出しは幅広で丸みのあるグロテスク体で、図とほぼ同じ大きさまで大きくなり、画像と重なったり裏に回ったりします。補助の文字はごく小さく軽く。地は暖かいオフホワイトの非塗工紙で、紙の繊維と意図された小さな不完全さがあります。",
     "traits": [
-      "孔版の特色",
-      "網点",
-      "版ずれの重ね刷り",
-      "文字が図になる",
-      "暖かな白い紙",
-      "非対称の編集"
+      "リソグラフの特色",
+      "ハーフトーンドット",
+      "版ズレの重ね刷り",
+      "大きな文字を図形に",
+      "生成り色の紙",
+      "アシンメトリーなエディトリアル"
     ],
     "good": [
       "主役がはっきりしていて、切り取ってもわかる写真：横顔、手、自転車、鳥",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "별색 어긋남 포스터",
-    "tagline": "사진을 글자가 그림이 되는 별색 공판 실험 포스터로 만듭니다. 망점, 판 어긋남, 따뜻한 종이.",
+    "name": "굵고 둥근 글자 · 리소그래프 오버프린트 · 동아리 전단지",
+    "old_name": "별색 어긋남 포스터",
+    "open": "두툼하고 둥근 큰 글자가 종이의 거의 절반을 차지하고, 원본 사진은 거친 망점 한 조각만 남았어요. 바탕을 거친 종이로 바꾸고 적은 수의 별색을 겹쳐 찍어요.",
+    "points": [
+      {
+        "title": "일하는 손만 남기기",
+        "text": "도면을 그리는 사람 그림의 한쪽 모서리에는 'SAME HANDS'라고 인쇄돼 있어요. 턱과 상반신 대부분, 나무 탁자는 잘라냈어요. 반소매와 팔, 펜을 쥔 손, 도면과 나무 자가 남아 있어요. 상반신 대부분이 잘려 나가니 카메라가 펜촉 앞까지 다가간 듯해요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "아주 작은 글자로 크게 보이게 하기",
+        "text": "검은 퍼그가 나온 그림에서는 크기 대비를 키우면 작은 개도 커 보여요. 개 머리와 큰 글자를 큼직하게 놓고, 왼쪽 아래 글자는 아주 작게 줄였어요. 이렇게 대비시키니 아담한 퍼그가 오히려 훨씬 커 보여요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "두툼하고 둥근 큰 글자를 망점 위에 얹고, 모서리에는 아주 작은 글자를 배치해요. 별색을 적게 쓰고 살짝 어긋나게 겹쳐 찍어요. 오래된 주전자를 찍어도 돼요. 주전자 주둥이와 김을 잘라 두 색 망점으로 만들고, 위에 큰 글자를 얹으면 돼요.",
+    "trick_prompt": "따뜻한 흰색 거친 종이 바탕, 주요 대상을 일부 잘라 확대해 거친 하프톤 망점으로 표현, 적은 수의 별색을 살짝 어긋나게 겹쳐 찍고, 위에 두툼하고 둥근 큰 글자를 얹으며 모서리에 아주 작은 글자 배치.",
+    "when": "부분적으로 볼거리가 있는 사진이면 다 쓸 수 있어요. 고양이나 개의 얼굴 사진, 거품이 있는 커피, 일하는 손 같은 사진이요.",
+    "tagline": "사진을 별색 리소그래프 실험 포스터로 바꿔요. 큰 글자를 그림처럼 쓰고, 망점과 어긋난 인쇄, 따뜻한 흰색 종이를 살려요.",
     "look": "주인공을 다시 들여다봅니다. 자르고, 키우고, 가리거나 가장 기억에 남는 부분만 남겨도 되며, 부드러운 아날로그 사진 느낌을 지닌 채 리소그래프와 실크스크린의 언어로 다시 찍어 냅니다. 사진에서 뽑은 별색 두세 가지에서 네 가지, 반투명 잉크가 겹치며 생긴 새로운 중간색, 뚜렷한 망점, 살짝 어긋난 판, 잉크 번짐, 희미한 복사기 노이즈가 보입니다. 구도는 비대칭이고 여백이 넓으며, 모든 요소가 하나의 시각 중심을 돕니다. 제목은 넓고 둥근 그로테스크 서체로 그림에 가까운 크기까지 커져 이미지와 겹치거나 뒤로 숨고, 보조 글자는 아주 작고 가볍습니다. 바탕은 따뜻한 오프화이트 비코팅 종이로, 종이 섬유와 의도된 작은 흠이 있습니다.",
     "traits": [
-      "공판 별색",
-      "망점",
-      "어긋난 겹쳐 찍기",
-      "글자가 곧 그림",
-      "따뜻한 흰 종이",
-      "비대칭 편집"
+      "리소그래프 별색",
+      "하프톤 망점",
+      "리소그래프 오버프린트",
+      "그림이 되는 큰 글자",
+      "따뜻한 흰색 종이",
+      "비대칭 편집 디자인"
     ],
     "good": [
       "주인공이 뚜렷하고 잘라도 알아볼 수 있는 사진: 옆얼굴, 손, 자전거, 새",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "ملصق بألوان موضعية وطباعة منزاحة",
-    "tagline": "يحوّل الصورة إلى ملصق تجريبي مطبوع بألوان موضعية: الحرف صورة، ونقاط شبكية، وانزياح، وورق دافئ.",
+    "name": "حروف سميكة مستديرة · طباعة ريزوغراف متراكبة · منشور دعائي لنادٍ",
+    "old_name": "ملصق بألوان موضعية وطباعة منزاحة",
+    "open": "تشغل الحروف الكبيرة السميكة والمستديرة ما يقارب نصف الورقة. لا يظهر من الصورة الأصلية سوى جزء من نقاط الهافتون الخشنة. والسطح ورق خشن، مع طباعة متراكبة بألوان طباعة خاصة قليلة.",
+    "points": [
+      {
+        "title": "لقطة لا يبقى فيها سوى يد تعمل",
+        "text": "في صورة الشخص أثناء رسم مخطط، تظهر عبارة «SAME HANDS» في زاوية. قُصّ الذقن ومعظم الجزء العلوي من الجسم والطاولة الخشبية. بقي القميص قصير الأكمام والذراع واليد التي تمسك القلم والمخطط والمسطرة الخشبية. وبعد اقتطاع نصف الجسد، يبدو كأن الكاميرا اقتربت حتى صارت أمام رأس القلم.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "حروف صغيرة جداً تبرز ضخامة رأس الكلب",
+        "text": "في صورة كلب باغ أسود، يجعل تفاوت الأحجام الكلب الصغير يبدو كبيراً. رأس الكلب والحروف كبيران جداً، أما الحروف في أسفل اليسار فصغيرة للغاية. وبفضل هذا التباين، يبدو كلب الباغ الصغير أكبر بكثير.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "توضع الحروف السميكة المستديرة فوق نقاط الهافتون، وتُضاف كلمات صغيرة جداً في الزاوية. ثم تُحصر الألوان في عدد قليل من ألوان الطباعة الخاصة لإحداث تراكب بطبعات مزاحة قليلاً. ويمكن استبدال ذلك بصورة غلاية ماء قديمة: تُقصّ فوهة الغلاية والبخار على هيئة نقاط بلونين، ثم توضع حروف كبيرة فوقهما.",
+    "trick_prompt": "خلفية من ورق خشن بلون أبيض دافئ، جزء مكبّر ومقصوص من العنصر الرئيسي على هيئة نقاط هافتون كبيرة وخشنة؛ طباعة متراكبة بإزاحة طفيفة باستخدام بضعة ألوان طباعة خاصة، وحروف كبيرة سميكة مستديرة فوقها، مع كلمات صغيرة جداً في الزاوية.",
+    "when": "يناسب هذا الأسلوب الصور التي يلفت فيها جزء محدد الانتباه: صور مقرّبة لقطط أو كلاب، وقهوة عليها رغوة، وأيدٍ تعمل.",
+    "tagline": "يحوّل الصورة إلى ملصق تجريبي بطباعة ريزوغراف بألوان طباعة خاصة: حروف كبيرة كأشكال، ونقاط الهافتون، وطبعات متراكبة بإزاحة على ورق أبيض دافئ.",
     "look": "يُعاد النظر في العنصر الرئيسي: قد يُقتطع أو يُكبّر أو يُحجب جزئياً أو يُختزل إلى أبرز أجزائه، مع الحفاظ على إحساس الصورة التناظرية الناعم، ثم يُعاد طبعه بلغة الريزوغراف والطباعة الحريرية. تظهر ألوان موضعية من اثنين إلى أربعة مستخلصة من الصورة، وألوان وسيطة جديدة حيث تتراكب الأحبار الشفافة، ونقاط شبكية واضحة، وانزياح طفيف، ونزّ حبر، وضجيج خفيف كالنسخ الضوئي. التكوين غير متناظر والفراغ واسع، وكل العناصر تدور حول مركز بصري واحد. العنوان بخط غروتسك عريض مستدير قد يكبر حتى يقارب حجم الصورة، فيتراكب معها أو يختفي خلفها، بينما يبقى النص المساعد صغيراً جداً وخفيفاً. الخلفية ورق غير مطلي بأبيض دافئ، فيه ألياف وعيوب صغيرة مقصودة.",
     "traits": [
-      "ريزوغراف بألوان موضعية",
-      "نقاط شبكية",
-      "تراكب منزاح",
-      "الحرف صورة",
+      "طباعة ريزوغراف بألوان طباعة خاصة",
+      "نقاط الهافتون",
+      "طباعة متراكبة بإزاحة",
+      "الحروف كأشكال",
       "ورق أبيض دافئ",
-      "تحرير غير متناظر"
+      "تصميم تحريري غير متماثل"
     ],
     "good": [
       "صور فيها عنصر جريء يبقى واضحاً بعد الاقتطاع: وجه جانبي، يد، دراجة، طائر",

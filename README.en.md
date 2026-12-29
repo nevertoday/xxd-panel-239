@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 239｜Misregistered Spot-Colour Poster
+# XXD Panel 239｜Heavy Rounded Type · Risograph Overprint · Club Flyer
 
 **Turns a photo into an experimental spot-colour print poster with big type, halftone and misregistration.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Big, heavy rounded letters take up nearly half the page. The original photo is reduced to a cropped patch of coarse halftone. The background switches to rough paper, printed with a small set of spot colours.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Crop to the working hands"><br><strong>Crop to the working hands</strong><br>The blueprint image has “SAME HANDS” printed in a corner. The chin, most of the upper body and the wooden table have been cropped away. What remains is a short sleeve, an arm, a hand holding a pen, the architectural drawing and a wooden ruler. With half the body gone, it feels as if the camera has moved right up to the pen tip.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Tiny type makes the big shapes bigger"><br><strong>Tiny type makes the big shapes bigger</strong><br>In the black pug image, stretching the contrast in scale makes even a small dog look big. The dog's head and the large type take up plenty of space, while the text in the lower left is minute. Against those huge shapes, the petite pug seems to grow a size.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Set big, rounded letters over the halftone and tuck very small type into a corner. Limit the palette to a few spot colours and give the overprint a slight misregistration. An old kettle works too: crop the spout and steam into two-colour halftone, then set big type across the top.
+
+Copy this line:
+
+> Warm off-white uncoated paper background, subject cropped in close and enlarged into coarse halftone dots; a few spot colours with slight misregistered overprint, big rounded type across the top, tiny type in a corner.
+
+**When to use it:** Works with any photo that has an interesting detail: a close-up of a cat or dog, a foamy coffee, or hands at work.
+
+**Formerly:** Misregistered Spot-Colour Poster<br>**Keywords:** Risograph spot colour · Halftone dots · Misregistered overprint · Type as image · Warm white paper · Asymmetric editorial
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 239 prompt.
 
-- **What it looks like:** Your subject is looked at again: it may be cropped, enlarged, partly hidden or reduced to its most memorable part, keeping a soft analogue photo feel, then reprinted in risograph and screen-print language. You can see two to four spot colours drawn from the photo, new in-between colours where translucent inks overlap, visible halftone dots, slight misregistration, ink bleed and faint photocopy noise. The layout is asymmetric with plenty of empty space, and everything revolves around one visual centre. The headline is set in a broad, rounded grotesk and can grow almost to the size of the image, overlapping or tucking behind it, while supporting text stays tiny and light. The ground is warm off-white uncoated paper with fibres and small, deliberate imperfections.
-- **Keywords:** Risograph spot colour · Halftone dots · Misregistered overprint · Type as image · Warm white paper · Asymmetric editorial
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

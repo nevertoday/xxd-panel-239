@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 239"
   short_description: "肥厚粗圆字·孔版套印·社团传单：把照片做成网点、错版、大字当图形的专色孔版实验海报"
-  default_prompt: "Use $xxd-panel-239 to turn my photo into Misregistered Spot-Colour Poster artwork."
+  default_prompt: "Use $xxd-panel-239 to turn my photo into Heavy Rounded Type artwork."
